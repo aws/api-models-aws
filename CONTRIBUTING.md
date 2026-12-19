@@ -12,9 +12,7 @@ sources. As such, we are unable to accept pull requests for any of the models in
 this repository, because they are developed and published by AWS service teams.
 Pull requests against the generated content will be closed.
 
-## Creating an Issue
-
-Before you create a new issue:
+## Getting Help and Reporting Discrepancies
 
 We can't accept requests for new AWS service features or changes to existing
 features in this repository. If you have a feature request, please use the
@@ -30,15 +28,15 @@ the [AWS Support Center](https://console.aws.amazon.com/support/home#/), or in
 the GitHub discussion forums for the relevant AWS SDK, located in that SDK's
 repository.
 
-Please **do** file an issue if you think you've found a bug in the generated
-models - that is, if the models don't match the service's API documentation.
+If a generated model differs from the service's API documentation, use the
+[AWS Support options in the README](README.md). To report a documentation
+error, use the feedback link on the affected page. For SDK-specific issues,
+visit the relevant [AWS SDK repository](https://github.com/aws).
 
-1. Please ensure there is not already an
-[open issue](https://github.com/aws/api-models-aws/issues) for the same problem.
-2. Include a code snippet that demonstrates the problem, if you can.
-3. Include a link to the relevant section of the service's API documentation.
-4. Anything you've tried to work around the issue yourself.
-5. Anything unusual about your environment or deployment.
+When reporting a discrepancy, link to the model and the relevant API reference.
+Identify the affected operation or member and explain the difference.
+If possible, include a minimal example, relevant environment details, and any
+workarounds you've tried. Remove sensitive information before sharing.
 
 ## Security issue notifications
 If you discover a potential security issue in this project we ask that you
